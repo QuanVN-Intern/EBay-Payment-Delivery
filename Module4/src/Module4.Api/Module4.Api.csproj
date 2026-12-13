@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>4e087b56-d722-4ca7-9968-779b1c22e756</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Module4.Core\Module4.Core.csproj" />
+    <ProjectReference Include="..\Module4.Infrastructure\Module4.Infrastructure.csproj" />
+    <ProjectReference Include="..\Module4.Payment\Module4.Payment.csproj" />
+    <ProjectReference Include="..\Module4.Shipping\Module4.Shipping.csproj" />
+  </ItemGroup>
+
+</Project>

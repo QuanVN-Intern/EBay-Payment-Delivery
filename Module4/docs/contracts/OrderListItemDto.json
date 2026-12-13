@@ -1,0 +1,12 @@
+{
+  "orderId": 5001,
+  "sessionId": 3001,
+  "sellerId": 12,
+  "sellerName": "TechGear Store",
+  "status": "Paid",
+  "total": 85.00,
+  "paymentMethod": "COD",
+  "orderDate": "2026-12-12T13:29:00Z",
+  "paymentDeadline": "2026-12-12T13:30:00Z",
+  "itemCount": 2
+}

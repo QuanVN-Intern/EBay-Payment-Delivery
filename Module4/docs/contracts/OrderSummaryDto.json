@@ -1,0 +1,7 @@
+{
+  "orderId": 5001,
+  "sellerId": 12,
+  "status": "PendingPayment",
+  "total": 85.00,
+  "depositAmount": 17.00
+}

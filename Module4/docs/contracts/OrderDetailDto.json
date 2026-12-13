@@ -1,0 +1,70 @@
+{
+  "orderId": 5001,
+  "sessionId": 3001,
+  "buyerId": 42,
+  "sellerId": 12,
+  "sellerName": "TechGear Store",
+  "status": "Shipping",
+  "sourceType": "BuyNow",
+  "paymentMethod": "COD",
+  "lines": [
+    {
+      "productId": 101,
+      "title": "Wireless Mechanical Keyboard",
+      "quantity": 2,
+      "unitPrice": 45.00,
+      "lineTotal": 90.00
+    }
+  ],
+  "subtotal": 90.00,
+  "voucherCode": "TECH10",
+  "discountAmount": 9.00,
+  "shippingFee": 5.00,
+  "shippingDiscount": 1.00,
+  "depositAmount": 17.00,
+  "total": 85.00,
+  "paymentDeadline": "2026-12-12T13:30:00Z",
+  "orderDate": "2026-12-12T13:29:00Z",
+  "cancelReason": null,
+  "shippingAddress": {
+    "fullName": "Nguyen Van A",
+    "phone": "0901234567",
+    "street": "123 Le Loi",
+    "city": "District 1",
+    "state": "Ho Chi Minh",
+    "country": "Vietnam"
+  },
+  "carrier": "GHN",
+  "trackingNumber": "GHN-2026-0005001",
+  "shippingStatus": "InTransit",
+  "history": [
+    {
+      "fromStatus": null,
+      "toStatus": "PendingPayment",
+      "source": "Buyer",
+      "note": "Order created at checkout",
+      "changedAt": "2026-12-12T13:29:00Z"
+    },
+    {
+      "fromStatus": "PendingPayment",
+      "toStatus": "Paid",
+      "source": "Payment",
+      "note": "COD deposit captured",
+      "changedAt": "2026-12-12T13:29:30Z"
+    },
+    {
+      "fromStatus": "Paid",
+      "toStatus": "Confirmed",
+      "source": "Seller",
+      "note": "Seller confirmed order",
+      "changedAt": "2026-12-12T13:35:00Z"
+    },
+    {
+      "fromStatus": "Confirmed",
+      "toStatus": "Shipping",
+      "source": "ShippingApi",
+      "note": "Handed over to carrier",
+      "changedAt": "2026-12-12T14:00:00Z"
+    }
+  ]
+}

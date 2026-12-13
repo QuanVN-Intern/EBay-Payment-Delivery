@@ -1,0 +1,7 @@
+{
+  "fromStatus": "PendingPayment",
+  "toStatus": "Paid",
+  "source": "Payment",
+  "note": "Deposit captured via PayPal",
+  "changedAt": "2026-12-12T13:29:30Z"
+}
