@@ -1,0 +1,22 @@
+{
+  "sellerId": 12,
+  "sellerName": "TechGear Store",
+  "lines": [
+    {
+      "productId": 101,
+      "title": "Wireless Mechanical Keyboard",
+      "quantity": 2,
+      "unitPrice": 45.00,
+      "lineTotal": 90.00
+    }
+  ],
+  "subtotal": 90.00,
+  "voucherCode": "TECH10",
+  "discountAmount": 9.00,
+  "totalWeightKg": 1.60,
+  "shippingFee": 5.00,
+  "shippingDiscount": 1.00,
+  "depositAmount": 17.00,
+  "total": 85.00,
+  "estimatedDays": 3
+}

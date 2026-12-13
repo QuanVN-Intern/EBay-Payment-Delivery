@@ -1,0 +1,24 @@
+{
+  "sessionId": 3001,
+  "paymentMethod": "COD",
+  "grandTotal": 109.00,
+  "depositTotal": 21.80,
+  "payableNow": 21.80,
+  "paymentDeadline": "2026-12-12T13:30:00Z",
+  "orders": [
+    {
+      "orderId": 5001,
+      "sellerId": 12,
+      "status": "PendingPayment",
+      "total": 85.00,
+      "depositAmount": 17.00
+    },
+    {
+      "orderId": 5002,
+      "sellerId": 18,
+      "status": "PendingPayment",
+      "total": 24.00,
+      "depositAmount": 4.80
+    }
+  ]
+}
